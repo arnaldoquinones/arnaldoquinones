@@ -1,10 +1,10 @@
 ## Hi there 👋
 <p align="justify">
-Con más de 24 años de experiencia en el Banco ICBC, he desempeñado roles tanto en el área administrativa como en el comercial, específicamente como oficial de negocios retail. Durante mi tiempo en administración, adquirí habilidades significativas en la preparación de informes utilizando SQL, contribuyendo así a la eficiencia operativa y la toma de decisiones informadas.
+With over 24 years of experience at ICBC Bank, I have held roles in both administrative and commercial areas, specifically as a Retail Banking Officer. During my time in administrative functions, I developed strong skills in report preparation using SQL, contributing to operational efficiency and informed decision-making.
 </p>
 <p align="justify">
-Me gradué como Licenciado en Administración de Empresas por la Universidad de Buenos Aires, donde consolidé mi comprensión de estrategias empresariales y gestión eficaz de recursos. Me caracterizo por ser una persona proactiva, orientada a resultados y con un alto nivel de empatía hacia mis compañeros de equipo.
+I hold a Bachelor’s degree in Business Administration from the University of Buenos Aires, where I strengthened my understanding of business strategy and effective resource management. I am characterized by a proactive, results-oriented mindset and a high level of empathy toward my teammates.
 </p>
 <p align="justify">
-Mi enfoque meticuloso y pensante me ha permitido enfrentar desafíos complejos con soluciones innovadoras, siempre buscando optimizar procesos y mejorar la experiencia del cliente. Estoy entusiasmado por explorar nuevas oportunidades donde pueda aplicar mi experiencia y contribuir al éxito de proyectos empresariales ambiciosos.
+My meticulous and analytical approach has enabled me to address complex challenges with innovative solutions, consistently seeking to optimize processes and enhance the customer experience. I am enthusiastic about exploring new opportunities where I can apply my experience and contribute to the success of ambitious business projects.
 </p>
