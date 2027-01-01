@@ -91,4 +91,4 @@ That history is the reason I work well on institutional problems: I have sat on 
 
 ## Contact
 
-Buenos Aires, Argentina · open to roles in AI engineering, RAG systems and applied AI instruction
+[LinkedIn](https://www.linkedin.com/in/apquinones/) · Buenos Aires, Argentina · open to roles in AI engineering, RAG systems and applied AI instruction
