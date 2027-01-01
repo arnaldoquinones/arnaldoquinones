@@ -14,7 +14,7 @@ My rule on every project: **no module ships without a metric.**
 | | |
 |---|---|
 | **[Sentinel / ARIA](https://github.com/arnaldoquinones/sentinel)** | Production RAG over institutional rulebooks. Hybrid BM25 + FAISS retrieval with RRF, BGE-M3, Neo4j graph, RAGAS ≈ 0.80. *Architecture documented, code private.* |
-| **VIRGILIO** | Self-adaptive document ingestion — diagnoses a document before deciding how to chunk it. In design. |
+| **[Tu Estilo Junín](https://github.com/arnaldoquinones/tu_estilo_junin)** | Management system and customer-facing web for a retail business. Cloudflare Workers, AI assistant for quotes, offline Windows build. Deployed. |
 | **DataChat Pro** | Natural-language to SQL. The LLM writes the query, SQLite computes the number, the LLM only phrases the answer. |
 | **[Institutional BI](https://github.com/arnaldoquinones/control_kpis)** | Two production Power BI models and a ~1,200-line Python ETL keeping 17 data sources in sync. |
 
